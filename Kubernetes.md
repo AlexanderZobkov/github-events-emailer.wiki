@@ -16,6 +16,23 @@ spec:
   type: NodePort
 ```
 
+```
+kubectl apply -f gee-service.yaml
+```
+
+```yaml
+apiVersion: v1
+kind: Secret
+metadata:
+  name: gee-secrets
+data:
+  token: <echo -n 'your-gh-token' | base64>
+```
+
+```
+kubectl apply -f gee-secrets.yaml
+```
+
 ```yaml
 apiVersion: v1
 kind: Pod
@@ -42,12 +59,6 @@ spec:
               name: gee-secrets
               key: token
 ```
-
-```yaml
-apiVersion: v1
-kind: Secret
-metadata:
-  name: gee-secrets
-data:
-  token: <echo -n 'your-gh-token' | base64>
+```
+kubectl apply -f gee-pod.yaml
 ```
