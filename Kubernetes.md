@@ -49,5 +49,5 @@ kind: Secret
 metadata:
   name: gee-secrets
 data:
-  token: <echo token | base64>
+  token: <echo -n 'your-gh-token' | base64>
 ```
