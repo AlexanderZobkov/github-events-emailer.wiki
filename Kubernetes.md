@@ -1,4 +1,4 @@
-```
+```yaml
 kind: Service
 apiVersion: v1
 metadata:
@@ -16,7 +16,7 @@ spec:
   type: NodePort
 ```
 
-```
+```yaml
 apiVersion: v1
 kind: Pod
 metadata:
@@ -43,7 +43,7 @@ spec:
               key: token
 ```
 
-```
+```yaml
 apiVersion: v1
 kind: Secret
 metadata:
